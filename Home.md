@@ -1,4 +1,6 @@
-Welcome! The purpose of this wiki is to:
+# Welcome to the OpenBCI_GUI developer Wiki!
+
+The purpose of this wiki is to:
 * guide new developers
 * suggest best practices
 * establish coding standards
