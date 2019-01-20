@@ -7,3 +7,4 @@ Welcome! The purpose of this wiki is to:
 # Contents
 * [[GitHub Workflow|GitHub Workflow]]
 * [[Developer Set Up|Developer Set Up]]
+* [[Coding Standards|Coding Standards]]
