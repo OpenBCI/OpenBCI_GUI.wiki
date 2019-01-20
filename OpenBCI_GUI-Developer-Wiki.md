@@ -1,4 +1,3 @@
-# OpenBCI_GUI Developer Wiki
 Welcome! The purpose of this wiki is to:
 * guide new developers
 * suggest best practices
