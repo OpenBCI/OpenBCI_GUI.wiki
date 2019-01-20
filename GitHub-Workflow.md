@@ -1,3 +1,5 @@
+_First, [download and install git](https://git-scm.com/downloads) for your platform. When ready, return here._
+
 # 1. Fork This Repo
 [How to fork a repo](https://help.github.com/articles/fork-a-repo/)
 
