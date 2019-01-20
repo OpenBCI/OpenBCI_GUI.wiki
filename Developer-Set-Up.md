@@ -75,4 +75,6 @@ Now you can launch the GUI with `Ctrl + Shift + B`.
 
 On Windows, git conveniently provides the _Git Bash_, which can be used from VSCode as pictured below. It's a great way to run git commands, such as branching, fetching, pushing, etc.
 
+VSCode has lots of great functionality, hidden from plain sight. It can help you with github commits, staging files, handling merge conflics, and much more. There are many extensions to discover. If you find something useful, please share it here!
+
 [[/images/VSCODE-GUI-SCREENSHOT.PNG|Visual Studio Code on Windows]]
