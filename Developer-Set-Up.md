@@ -83,6 +83,13 @@ VSCode has lots of great functionality, hidden from plain sight. It can help you
 # Running the HUB
 To run and test the GUI, you will need to have the OpenBCIHub running in the background.
 
+### Download binary
 The simplest thing to do is [download the lastest version of the HUB](https://github.com/OpenBCI/OpenBCI_Hub/releases/latest) and leave it running in the background. Make sure  you run as administrator on Win/Linux.
 
+### Run from code
 Alternatively, if you are writing code for the HUB too, launch the HUB from VSCode. You'll need two VSCode windows: One with the HUB, one with the GUI. Launch the HUB first then the GUI.
+
+### Run from within the GUI
+One more alternative is to have the GUI launch the HUB automatically. To do this, copy the `OpenBCIHub` directory (or `OpenBCIHub.app` on Mac) to the `OpenBCI_GUI/data` directory.
+
+The GUI will take care of launching and closing the HUB. No need to run it manually.
