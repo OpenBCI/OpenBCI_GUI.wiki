@@ -1,10 +1,29 @@
 _First, [[fork the repo and clone it locally.|GitHub Workflow]] When done, return here._
 
 # Software
-Install:
+### Install:
 * [Git](https://git-scm.com/downloads)
-* [Visual Studio Code](https://code.visualstudio.com/)\
+* [Processing](https://processing.org/download/)
+* [Visual Studio Code](https://code.visualstudio.com/)
 
-Learn more about VSCode:
+### Installing Processing on Linux:
+[This is an excellent guide for installing Processing on Linux](http://www.artsnova.com/processing/installing-processing-ubuntu-linux-tutorial.html)
+
+To build from VSCode, you also have to add processing-java to your PATH:
+
+`sudo su -c "ln -s /opt/processing-3.0.2/processing-java /usr/local/bin/processing-java"`
+
+### Learn more about VSCode:
 * [Intro Videos](https://code.visualstudio.com/docs/getstarted/introvideos)
 * [Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
+
+# Visual Studio Code Set Up
+1. Open VSCode
+1. Click `"Open folder..."`
+1. Select your `OpenBCI_GUI` folder.
+
+Now you should see all the files in the explorer on the left.
+1. Switch to the **Extensions** manager with `Ctrl + Shift + X` or click the icon on the left.
+1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension.
+1. Hit `Ctrl + Shift + B`.
+1. Click on the message `No build task to run found. Configure Build Task...`
