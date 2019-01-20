@@ -18,12 +18,55 @@ To build from VSCode, you also have to add processing-java to your PATH:
 * [Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
 
 # Visual Studio Code Set Up
+## Open the project
 1. Open VSCode
 1. Click `"Open folder..."`
 1. Select your `OpenBCI_GUI` folder.
 
 Now you should see all the files in the explorer on the left.
+
+## Launch GUI from VSCode
 1. Switch to the **Extensions** manager with `Ctrl + Shift + X` or click the icon on the left.
 1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension.
 1. Hit `Ctrl + Shift + B`.
 1. Click on the message `No build task to run found. Configure Build Task...`
+1. Click `Create tasks.json file from template` then `Others`
+
+This will create a `tasks.json` file under a `.vscode` directory. Open it, and replace the contents with this text:
+```
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Run Sketch",
+        "type": "shell",
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "command": "${config:processing.path}",
+        "presentation": {
+          "echo": true,
+          "reveal": "always",
+          "focus": false,
+          "panel": "dedicated"
+        },
+        "args": [
+          "--force",
+          "--sketch=${workspaceRoot}/OpenBCI_GUI",
+          "--output=${workspaceRoot}/OpenBCI_GUI/build",
+          "--run"
+        ],
+        "windows": {
+          "args": [
+            "--force",
+            "--sketch=\"${workspaceRoot}\\OpenBCI_GUI\"",
+            "--output=${workspaceRoot}\\OpenBCI_GUI\\build",
+            "--run"
+          ]
+        }
+      }
+    ]
+  }  
+```
+Now you can launch the GUI with `Ctrl + Shift + B`.
