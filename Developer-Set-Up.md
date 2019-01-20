@@ -69,4 +69,10 @@ This will create a `tasks.json` file under a `.vscode` directory. Open it, and r
     ]
   }  
 ```
+[link text](files/tasks.json)
+
 Now you can launch the GUI with `Ctrl + Shift + B`.
+
+On Windows, git conveniently provides the _Git Bash_, which can be used from VSCode as pictured below. It's a great way to run git commands, such as branching, fetching, pushing, etc.
+
+[[/images/VSCODE-GUI-SCREENSHOT.PNG|Visual Studio Code on Windows]]
