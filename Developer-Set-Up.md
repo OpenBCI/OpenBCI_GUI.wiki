@@ -92,4 +92,4 @@ Alternatively, if you are writing code for the HUB too, launch the HUB from VSCo
 ### Run from within the GUI
 One more alternative is to have the GUI launch the HUB automatically. To do this, copy the `OpenBCIHub` directory (or `OpenBCIHub.app` on Mac) to the `OpenBCI_GUI/data` directory.
 
-The GUI will take care of launching and closing the HUB. No need to run it manually.
+The GUI will take care of launching and closing the HUB. No need to run it manually. On Win/Linux, you may have to run VSCode as administrator for this to work.
