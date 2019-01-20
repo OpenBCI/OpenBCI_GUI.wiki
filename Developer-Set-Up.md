@@ -79,3 +79,7 @@ On Windows, git conveniently provides the _Git Bash_, which can be used from VSC
 VSCode has lots of great functionality, hidden from plain sight. It can help you with github commits, staging files, handling merge conflics, and much more. There are many extensions to discover. If you find something useful, please share it here!
 
 [[/images/VSCODE-GUI-SCREENSHOT.PNG|Visual Studio Code on Windows]]
+
+# Running the HUB
+To run and test the GUI, you will need to have the OpenBCIHub running in the background.
+The simplest thing to do is [download the lastest version of the HUB](https://github.com/OpenBCI/OpenBCI_Hub/releases/latest) and leave it running in the background. Make sure  you run as administrator on Win/Linux.
