@@ -3,6 +3,7 @@ _First, [[fork the repo and clone it locally.|GitHub Workflow]] When done, retur
 # Software
 ### Install:
 * [Git](https://git-scm.com/downloads)
+* [Java](https://www.java.com/en/download/)
 * [Processing](https://processing.org/download/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 
