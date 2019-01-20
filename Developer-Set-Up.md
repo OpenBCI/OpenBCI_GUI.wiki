@@ -32,7 +32,44 @@ Now you should see all the files in the explorer on the left.
 1. Click on the message `No build task to run found. Configure Build Task...`
 1. Click `Create tasks.json file from template` then `Others`
 
-This will create a `tasks.json` file under a `.vscode` directory. Open it, and replace it with [this file](files/tasks.json).
+This will create a `tasks.json` file under a `.vscode` directory. Open it, and replace it with [this file](files/tasks.json). Text here:
+
+```
+{
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "Run Sketch",
+        "type": "shell",
+        "group": {
+          "kind": "build",
+          "isDefault": true
+        },
+        "command": "${config:processing.path}",
+        "presentation": {
+          "echo": true,
+          "reveal": "always",
+          "focus": false,
+          "panel": "dedicated"
+        },
+        "args": [
+          "--force",
+          "--sketch=${workspaceRoot}/OpenBCI_GUI",
+          "--output=${workspaceRoot}/OpenBCI_GUI/build",
+          "--run"
+        ],
+        "windows": {
+          "args": [
+            "--force",
+            "--sketch=\"${workspaceRoot}\\OpenBCI_GUI\"",
+            "--output=${workspaceRoot}\\OpenBCI_GUI\\build",
+            "--run"
+          ]
+        }
+      }
+    ]
+  }
+```
 
 Now you can launch the GUI with `Ctrl + Shift + B`.
 
