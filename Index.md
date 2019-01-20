@@ -1,0 +1,1 @@
+The purpose of this Wiki is to help developers and contributors.
