@@ -1,4 +1,5 @@
 # Contents
 * [[GitHub Workflow|GitHub Workflow]]
 * [[Developer Set Up|Developer Set Up]]
+* [[Release Process|Release Process]]
 * [[Coding Standards|Coding Standards]]
