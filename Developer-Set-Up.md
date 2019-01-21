@@ -7,18 +7,25 @@ _First, [[fork the repo and clone it locally.|GitHub Workflow]] When done, retur
 * [Processing](https://processing.org/download/)
 * [Visual Studio Code](https://code.visualstudio.com/)
 
-### Installing Processing on Linux:
-[This is an excellent guide for installing Processing on Linux](http://www.artsnova.com/processing/installing-processing-ubuntu-linux-tutorial.html)
-
-To build from VSCode, you also have to add processing-java to your PATH:
-
-`sudo su -c "ln -s /opt/processing-3.0.2/processing-java /usr/local/bin/processing-java"`
+### Installing Processing On Windows:
+There are a few extra steps to be able to run the GUI from VSCode:
+1. Open the "Advanced System Settings" by running sysdm.cpl
+1. In the "System Properties" window, click on the Advanced tab.
+1. In the "Advanced" section, click the Environment Variables button.
+1. Edit the "Path" variable. Append the processing path (Example: `C:\Program Files\Processing-3.0.1\`) to the variable value. Each entry is separated with a semicolon.
 
 ### Installing Processing on Mac:
 There are a few extra steps to be able to run the GUI from VSCode:
 1. Launch Processing
 1. Go to the menu `Tools -> Install "processing-java"`
 1. Click `OK` and enter your password.
+
+### Installing Processing on Linux:
+[This is an excellent guide for installing Processing on Linux](http://www.artsnova.com/processing/installing-processing-ubuntu-linux-tutorial.html)
+
+To build from VSCode, you also have to add processing-java to your PATH:
+
+`sudo su -c "ln -s /opt/processing-3.0.2/processing-java /usr/local/bin/processing-java"`
 
 ### Learn more about VSCode:
 * [Intro Videos](https://code.visualstudio.com/docs/getstarted/introvideos)
