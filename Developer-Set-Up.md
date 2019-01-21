@@ -27,10 +27,10 @@ To build from VSCode, you also have to add processing-java to your PATH:
 Now you should see all the files in the explorer on the left.
 
 ## Launch GUI from VSCode
-1. Switch to the **Extensions** manager with `Ctrl/Command + Shift + X` or click the icon on the left.
+1. Switch to the **Extensions** manager with `Ctrl+ Shift + X` or click the icon on the left.
 1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension.
 1. Click "reload" after it installs.
-1. Hit `Ctrl/Command + Shift + B`.
+1. Hit `Ctrl+ Shift + B`.
 1. Click on the message `No build task to run found. Configure Build Task...`
 1. Click `Create tasks.json file from template` then `Others`
 
@@ -73,7 +73,7 @@ This will create a `tasks.json` file under a `.vscode` directory. Open it, and r
   }
 ```
 
-Now you can launch the GUI with `Ctrl/Command + Shift + B`.
+Now you can launch the GUI with `Ctrl+ Shift + B`.
 
 On Windows, git conveniently provides the _Git Bash_, which can be used from VSCode as pictured below. It's a great way to run git commands, such as branching, fetching, pushing, etc.
 
