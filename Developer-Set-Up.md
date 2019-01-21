@@ -28,7 +28,8 @@ Now you should see all the files in the explorer on the left.
 
 ## Launch GUI from VSCode
 1. Switch to the **Extensions** manager with `Ctrl + Shift + X` or click the icon on the left.
-1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension. Click "reload" after it installs.
+1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension.
+1. Click "reload" after it installs.
 1. Hit `Ctrl + Shift + B`.
 1. Click on the message `No build task to run found. Configure Build Task...`
 1. Click `Create tasks.json file from template` then `Others`
