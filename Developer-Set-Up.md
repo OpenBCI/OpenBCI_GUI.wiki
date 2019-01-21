@@ -34,12 +34,10 @@ Now you should see all the files in the explorer on the left.
 
 ## Launching the GUI from VSCode
 ### Install Libraries
-1. Go to the `OpenBCI_GUI` folder you cloned.
-1. Copy the contents of `OpenBCI_GUI/OpenBCI_GUI/libraries` to Processing's `libraries` folder:
-
-On Mac: `/Users/<username>/Documents/Processing`
-
-On Windows: `C:\Users\<username>\Documents\Processing`
+* Go to the `OpenBCI_GUI` folder you cloned.
+* Copy the contents of `OpenBCI_GUI/OpenBCI_GUI/libraries` to Processing's `libraries` folder:
+  * On Mac: `/Users/<username>/Documents/Processing/libraries`
+  * On Windows: `C:\Users\<username>\Documents\Processing\libraries`
 
 ### Install the Processing Extension
 1. Switch to the **Extensions** manager with `Ctrl+ Shift + X` or click the icon on the left.
