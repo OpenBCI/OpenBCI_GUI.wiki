@@ -27,10 +27,10 @@ To build from VSCode, you also have to add processing-java to your PATH:
 Now you should see all the files in the explorer on the left.
 
 ## Launch GUI from VSCode
-1. Switch to the **Extensions** manager with `Ctrl + Shift + X` or click the icon on the left.
+1. Switch to the **Extensions** manager with `Ctrl/Command + Shift + X` or click the icon on the left.
 1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension.
 1. Click "reload" after it installs.
-1. Hit `Ctrl + Shift + B`.
+1. Hit `Ctrl/Command + Shift + B`.
 1. Click on the message `No build task to run found. Configure Build Task...`
 1. Click `Create tasks.json file from template` then `Others`
 
@@ -73,7 +73,7 @@ This will create a `tasks.json` file under a `.vscode` directory. Open it, and r
   }
 ```
 
-Now you can launch the GUI with `Ctrl + Shift + B`.
+Now you can launch the GUI with `Ctrl/Command + Shift + B`.
 
 On Windows, git conveniently provides the _Git Bash_, which can be used from VSCode as pictured below. It's a great way to run git commands, such as branching, fetching, pushing, etc.
 
@@ -85,7 +85,7 @@ VSCode has lots of great functionality, hidden from plain sight. It can help you
 To run and test the GUI, you will need to have the OpenBCIHub running in the background.
 
 ### Option 1: Download App
-The simplest thing to do is [download the lastest version of the HUB](https://github.com/OpenBCI/OpenBCI_Hub/releases/latest) and leave it running in the background. Make sure you run as administrator on Win/Linux.
+The simplest thing to do is [download the latest version of the HUB](https://github.com/OpenBCI/OpenBCI_Hub/releases/latest) and leave it running in the background. Make sure you run as administrator on Win/Linux.
 
 ### Option 2: Run from code
 Alternatively, if you are writing code for the HUB too, launch the HUB from VSCode. You'll need two VSCode windows: One with the HUB, one with the GUI. Launch the HUB first then the GUI.
