@@ -14,6 +14,12 @@ To build from VSCode, you also have to add processing-java to your PATH:
 
 `sudo su -c "ln -s /opt/processing-3.0.2/processing-java /usr/local/bin/processing-java"`
 
+### Installing Processing on Mac:
+There are a few extra steps to be able to run the GUI from VSCode:
+1. Launch Processing
+1. Go to the menu `Tools -> Install "processing-java"`
+1. Click `OK` and enter your password.
+
 ### Learn more about VSCode:
 * [Intro Videos](https://code.visualstudio.com/docs/getstarted/introvideos)
 * [Tips and Tricks](https://code.visualstudio.com/docs/getstarted/tips-and-tricks)
@@ -26,11 +32,20 @@ To build from VSCode, you also have to add processing-java to your PATH:
 
 Now you should see all the files in the explorer on the left.
 
-## Launch GUI from VSCode
+## Launching the GUI from VSCode
+### Install Libraries
+1. Go to the `OpenBCI_GUI` folder you cloned.
+1. Copy the contents of `OpenBCI_GUI/OpenBCI_GUI/libraries` to Processing's `libraries` folder:
+On Mac: `/Users/<username>/Documents/Processing`
+On Windows: `C:\Users\<username>\Documents\Processing`
+
+### Install the Processing Extension
 1. Switch to the **Extensions** manager with `Ctrl+ Shift + X` or click the icon on the left.
 1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension.
-1. Click "reload" after it installs.
-1. Hit `Ctrl+ Shift + B`.
+1. Click "reload" after it installs. Or relaunch VSCode.
+
+### Set up your tasks.json file
+1. With the GUI project open, Hit `Ctrl+ Shift + B`.
 1. Click on the message `No build task to run found. Configure Build Task...`
 1. Click `Create tasks.json file from template` then `Others`
 
