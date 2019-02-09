@@ -1,1 +1,9 @@
-# Placeholder for release instructions
+# Run the release script
+
+The release process is simple. Just run the script "make-release.py" found in the root of the repository.
+
+`> python make-release.py`
+
+When prompted, drag and drop the OpenBCIHub folder (or .app file on mac). The script will copy the Hub to the right location.
+
+When finished, the script will print the location of the .zip file for upload.
