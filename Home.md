@@ -11,3 +11,4 @@ The purpose of this wiki is to:
 * [[Developer Set Up|Developer Set Up]]
 * [[Release Process|Release Process]]
 * [[Coding Standards|Coding Standards]]
+* [[Issues Running The GUI After Downloading|Issues Running The GUI After Downloading]]
