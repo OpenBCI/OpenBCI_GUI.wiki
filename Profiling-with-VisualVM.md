@@ -1,7 +1,7 @@
 There's an excellent [guide on VisualVM here](https://engineering.talkdesk.com/ninjas-guide-to-getting-started-with-visualvm-f8bff061f7e7). If you read it start to finish, you'll know more than the guy writing this wiki.
 
 # Download and run VisualVM
-VisualVM might already beon you computer in the 'bin' folder of your java installation. If not, [download it here](https://visualvm.github.io/).
+VisualVM might already be on you computer in the 'bin' folder of your java installation. If not, [download it here](https://visualvm.github.io/).
 Run VisualVM:
 
 [[/images/VISUALVM-LAUNCH.PNG|Launch VisualVM]]
