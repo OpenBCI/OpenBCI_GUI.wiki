@@ -45,6 +45,7 @@ Now you should see all the files in the explorer on the left.
 * Copy the contents of `OpenBCI_GUI/OpenBCI_GUI/libraries` to Processing's `libraries` folder:
   * On Mac: `/Users/<username>/Documents/Processing/libraries`
   * On Windows: `C:\Users\<username>\Documents\Processing\libraries`
+
 * If you get `Duplicate libraries found for com.sun.jna.`, delete the `jna` library in Processing folder you just copied to. Keeping this library in the project folder fixes LSL networking in GUI Standalone for all OS.
 
 ### Install the Processing Extension
