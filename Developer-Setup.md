@@ -52,7 +52,7 @@ Now you should see all the files in the explorer on the left.
 1. Click "reload" after it installs. Or relaunch VSCode.
 
 ### Set up your tasks.json file
-1. With the GUI project open, Hit `Ctrl+ Shift + B`.
+1. With the GUI project open, Hit `Ctrl + Shift + B` on Windows, or `Cmd + Shift + B` on Mac.
 1. Click on the message `No build task to run found. Configure Build Task...`
 1. Click `Create tasks.json file from template` then `Others`
 
