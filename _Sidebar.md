@@ -1,6 +1,6 @@
 # Contents
 * [[GitHub Workflow|GitHub Workflow]]
-* [[Developer Set Up|Developer Set Up]]
+* [[Developer Setup|Developer Setup]]
 * [[Release Process|Release Process]]
 * [[Coding Standards|Coding Standards]]
 * [[Issues Running The GUI After Downloading|Issues Running The GUI After Downloading]]
