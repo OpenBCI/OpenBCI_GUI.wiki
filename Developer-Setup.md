@@ -118,3 +118,8 @@ Alternatively, if you are writing code for the HUB too, launch the HUB from VSCo
 One more alternative is to have the GUI launch the HUB automatically. To do this, copy the `OpenBCIHub` app directory (or `OpenBCIHub.app` on Mac) to the `OpenBCI_GUI/data` directory.
 
 The GUI will take care of launching and closing the HUB. No need to run it manually. On Win/Linux, you may have to run VSCode as administrator for this to work.
+
+# Troubleshooting
+
+### Linux
+If you get `Error: Could not find build output: ......./application.linux64` when running `make-release.py`, there may be an issue with permissions. This can be fixed by using built-in Linux repair tools. Try `sudo touch /forcefsck` to force Ubuntu to check the filesystem on next boot.
