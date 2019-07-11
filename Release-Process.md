@@ -24,4 +24,7 @@ When finished, the script will print the location of the .zip file for upload.
 * On Mac:
   * Look for "successfully signed app" if you expect to sign the app.
   * A .dmg file will be created.
-* Upload the .dmg/.zip to the release page
+* On Linux:
+  * App does not need to be signed
+  * A .zip file will be made for the 64bit distribution ex. `openbcigui_v4.1.3-beta.2_linux64.zip`
+* Upload the .dmg/.zip files to the release page
