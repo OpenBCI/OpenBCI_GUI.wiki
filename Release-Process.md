@@ -14,12 +14,11 @@ When finished, the script will print the location of the .zip file for upload.
 
 # Release Checklist
 * Create A release in the releases tab in Github
-* * Paste the verison number in the Tag and the Title fields
-* * Paste the Change log contents (for this version) in the description
-* * Check "This is a pre-release" if it's a beta release
-
+  * Paste the verison number in the Tag and the Title fields
+  * Paste the Change log contents (for this version) in the description
+  * Check "This is a pre-release" if it's a beta release
 * Go to vscode (or whatever)
-* `git checkout <tag name>` ex: `git checkout v4.1.3-beta.2`
-* Run the release script as described above. Look for "successfully signed app" if you expect to sign the app.
-* A .dmg file will be created.
-* Upload the .dmg to the release
+  * `git checkout <tag name>` ex: `git checkout v4.1.3-beta.2`
+  * Run the release script as described above. Look for "successfully signed app" if you expect to sign the app.
+  * A .dmg file will be created.
+* Upload the .dmg to the release page
