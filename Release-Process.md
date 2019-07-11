@@ -13,7 +13,7 @@ When prompted, drag and drop the OpenBCIHub folder (or .app file on mac). The sc
 When finished, the script will print the location of the .zip file for upload.
 
 # Release Checklist
-* Create A release in the releases tab in Github
+* Create a release in the releases tab in Github
   * Paste the verison number in the Tag and the Title fields
   * Paste the Change log contents (for this version) in the description
   * Check "This is a pre-release" if it's a beta release
