@@ -23,6 +23,7 @@ When finished, the script will print the location of the .zip file for upload.
   * Run the release script as described above. Follow the steps.
   * On Windows:
     * If signing, say yes
+    * [For windows signing to work, you need to add signtool to you path (click)](https://www.godaddy.com/help/windows-cmd-signtool-is-not-recognized-as-an-internal-or-external-command-operable-program-or-batch-file-19987)
     * Enter the path to the .pfx file (including the file name at the end)
     * Enter the signing password
   * On Mac:
