@@ -27,7 +27,7 @@ When finished, the script will print the location of the .zip file for upload.
     * Enter the path to the .pfx file (including the file name at the end)
     * Enter the signing password
     * Sometimes, windows will throw an error saying it can't delete a folder (directory is not empty). If so, delete the folder manually and try again.
-    * Also, for building 32 bit, you'll need to install processing for windows 32 bit. Then, rename processing-java.exe to processing-java32.exe, and add the containing folder to your PATH
+    * Also, for building 32 bit, you'll need to [install Processing for Windows 32 bit](https://processing.org/download/). Then, rename processing-java.exe to processing-java32.exe, and add the containing folder to your PATH
   * On Mac:
     * Look for "successfully signed app" if you expect to sign the app.
     * A .dmg file will be created.
