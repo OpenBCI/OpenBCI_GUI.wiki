@@ -21,6 +21,10 @@ When finished, the script will print the location of the .zip file for upload.
   * `git fetch --all`
   * `git checkout <tag name>` ex: `git checkout v4.1.3-beta.2`
   * Run the release script as described above. Follow the steps.
+* On Windows:
+  * If signing, say yes
+  * Enter the path to the .pfx file (including the file name at the end)
+  * Enter the signing password
 * On Mac:
   * Look for "successfully signed app" if you expect to sign the app.
   * A .dmg file will be created.
