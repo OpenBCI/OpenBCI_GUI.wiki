@@ -28,7 +28,7 @@ When finished, the script will print the location of the .zip file for upload.
     * Enter the signing password
     * Sometimes, windows will throw an error saying it can't delete a folder (directory is not empty). If so, delete the folder manually and try again.
     * Also, for building 32 bit, you'll need to [install Processing for Windows 32 bit](https://processing.org/download/). Then, rename processing-java.exe to processing-java32.exe, and add the containing folder to your PATH
-    * For now, make sure to build 64bit-GUI w/ 64bit-Hub and a 32bit-GUI w/ 32bit-Hub
+    * For now, make sure to build 64bit-GUI w/ 64bit-Hub and a 32bit-GUI w/ 32bit-Hub.
   * On Mac: 
     * Look for "successfully signed app" if you expect to sign the app.
     * A .dmg file will be created.
