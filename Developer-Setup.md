@@ -10,7 +10,7 @@ _First, [[fork the repo and clone it locally.|GitHub Workflow]] When done, retur
 ### Installing Processing On Windows:
 There are a few extra steps to be able to run the GUI from VSCode:
 1. Open the "System Properties" window:
-   1. Type "Advanced System Settings" in the search bar
+   1. Type "Advanced System Settings" in the windows search bar
    1. Select "View advanced system settings"
 1. In the "System Properties" window, click on the Advanced tab.
 1. In the "Advanced" section, click the Environment Variables button.
