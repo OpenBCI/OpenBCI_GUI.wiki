@@ -37,7 +37,7 @@ To build from VSCode, you also have to add processing-java to your PATH:
 ## Open the project
 1. Open VSCode
 1. Click `"Open folder..."`
-1. Select your `OpenBCI_GUI` folder.
+1. Select your `OpenBCI_GUI` folder. (**NOT** `OpenBCI_GUI/OpenBCI_GUI`)
 
 Now you should see all the files in the explorer on the left.
 
