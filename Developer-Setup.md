@@ -107,7 +107,7 @@ VSCode has lots of great functionality, hidden from plain sight. It can help you
 
 [[/images/VSCODE-GUI-SCREENSHOT.PNG|Visual Studio Code on Windows]]
 
-# Running the HUB
+# Running the HUB (Skip this for the dev-brainflow branch)
 To run and test the GUI, you will need to have the OpenBCIHub running in the background.
 
 ### Option 1: Download App
