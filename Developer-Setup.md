@@ -50,6 +50,9 @@ Now you should see all the files in the explorer on the left.
 
 * If you get `Duplicate libraries found for com.sun.jna.`, delete the `jna` library in Processing folder you just copied to. Keeping this library in the project folder fixes LSL networking in GUI Standalone for all OS.
 
+* Even better if you don't want to copy libraries every time: make a symbolic link.
+  * On Windows: `mklink /D C:\Users\<username>\Documents\Processing\libraries C:\Users\<username>\git\OpenBCI_GUI\OpenBCI_GUI\libraries`
+
 ### Install the Processing Extension
 1. Switch to the **Extensions** manager with `Ctrl+ Shift + X` or click the icon on the left.
 1. Search for **Processing** and install the [Processing Language](https://marketplace.visualstudio.com/items?itemName=Tobiah.language-pde) extension.
