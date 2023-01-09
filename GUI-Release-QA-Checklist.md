@@ -6,17 +6,11 @@ The OpenBCI GUI is the official tool for getting started with OpenBCI hardware. 
 ### System Requirements
 
 Hardware:
-
-
-
 * 1.6 GHz or faster processor
 * 2 GB of RAM
 * 400 MB of hard drive space (minimum)
 
 OpenBCI GUI has been tested on the following platforms:
-
-
-
 * OS X 10.8.5 or later
 * Windows 8.1 and 10 (64-bit)
 * Linux Ubuntu Desktop 18
@@ -26,10 +20,7 @@ OpenGL acceleration is required.
 
 ### GUI Data Location
 
-**	**All Console Logs, Recordings, and Settings files are located in the same location on all operating systems: 
-
-
-
+**All Console Logs, Recordings, and Settings files are located in the same location on all operating systems:**
 * **[Your User Name]/Documents/OpenBCI_GUI/**
 
 
@@ -38,7 +29,6 @@ OpenGL acceleration is required.
 	When the GUI starts up, it will display the current version. This version will also be displayed in the title bar of the application. The Control Panel class and .pde file is the most exhaustive for this project. This is where we select our options for how we would like to start a session.
 
 Available Data Modes:
-
 * Cyton
 * Cyton + WiFi
 * Cyton + Daisy
@@ -57,14 +47,12 @@ Available Data Modes:
 For each Data Source, there is also the option for a BrainFlow Streamer. This allows users to stream data to either a file or over the network, independently of the networking widget. The difference here is that it is formatted to work directly with BrainFlow. By default, we will save data in the same location as GUI CSV data but in the BrainFlow format. This means we are saving data in two formats at the same time.
 
 
-
 ### GUI Widgets
 
 	The GUI has a Widget framework which allows users to accomplish a variety and combination of tasks. Visit the [GUI Widget Guide](https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/) for more information. Also, here is a full list of the Widgets in the GUI. Please note, some widgets can only be accessed depending on the data mode selected.
 
  \
 All GUI Widgets listed in the order of instantiation:
-
 * Time Series
 * FFT Plot
 * Accelerometer
@@ -93,6 +81,7 @@ All GUI Widgets listed in the order of instantiation:
 
 
 ### GUI Console Log
+![Screen Shot 2023-01-09 at 9 42 00 AM](https://user-images.githubusercontent.com/25914123/211359194-690d79d2-352f-47cc-b19a-30ed376c2da1.png)
 
 
 ### Third Party Integrations via Networking
