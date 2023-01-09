@@ -26,7 +26,7 @@ OpenGL acceleration is required.
 
 ### The GUI Control Panel
 
-	When the GUI starts up, it will display the current version. This version will also be displayed in the title bar of the application. The Control Panel class and .pde file is the most exhaustive for this project. This is where we select our options for how we would like to start a session.
+When the GUI starts up, it will display the current version. This version will also be displayed in the title bar of the application. The Control Panel class and .pde file is the most exhaustive for this project. This is where we select our options for how we would like to start a session.
 
 Available Data Modes:
 * Cyton
