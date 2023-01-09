@@ -49,9 +49,9 @@ For each Data Source, there is also the option for a BrainFlow Streamer. This al
 
 ### GUI Widgets
 
-	The GUI has a Widget framework which allows users to accomplish a variety and combination of tasks. Visit the [GUI Widget Guide](https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/) for more information. Also, here is a full list of the Widgets in the GUI. Please note, some widgets can only be accessed depending on the data mode selected.
+The GUI has a Widget framework which allows users to accomplish a variety and combination of tasks. Visit the [GUI Widget Guide](https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/) for more information. Also, here is a full list of the Widgets in the GUI. Please note, some widgets can only be accessed depending on the data mode selected.
 
- \
+
 All GUI Widgets listed in the order of instantiation:
 * Time Series
 * FFT Plot
