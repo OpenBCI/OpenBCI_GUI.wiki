@@ -104,8 +104,9 @@ Networking Protocols and use cases:
 
 ### Towards QA Testing the OpenBCI GUI
 
-	You should now understand that the number of combinations of features to test is quite daunting. As of GUI 5.1.0, there are no major issues with any individual features that handle data. If you think there is an issue, please [review the open issues on GitHub](https://github.com/OpenBCI/OpenBCI_GUI/issues). If it does not exist, please make a new issue or feature request. \
-	Even though there are many options, there are still a few tests that can be done to test the overall stability of crucial functions of the application. **Please understand that issues connecting to a board are usually not related to issues with the GUI. **Example: BOARD_NOT_READY error when trying to connect to a Cyton or Ganglion. This does not mean that the GUI is “crashed” or “broken”. This particular error probably means the board needs to physically be turned off and back on, as it is not listening. _This is the most important concept to understand when QA testing the GUI: hardware issues are not equal to software issues._
+You should now understand that the number of combinations of features to test is quite daunting. As of GUI 5.1.0, there are no major issues with any individual features that handle data. If you think there is an issue, please [review the open issues on GitHub](https://github.com/OpenBCI/OpenBCI_GUI/issues). If it does not exist, please make a new issue or feature request.
+
+Even though there are many options, there are still a few tests that can be done to test the overall stability of crucial functions of the application. **Please understand that issues connecting to a board are usually not related to issues with the GUI. **Example: BOARD_NOT_READY error when trying to connect to a Cyton or Ganglion. This does not mean that the GUI is “crashed” or “broken”. This particular error probably means the board needs to physically be turned off and back on, as it is not listening. _This is the most important concept to understand when QA testing the GUI: hardware issues are not equal to software issues._
 
 In addition to the GUI Console Log file, there are BrainFlow-specific log files which save data related to the connection between the GUI and an OpenBCI Board. You will find this next to the recording files in a given session folder.
 
