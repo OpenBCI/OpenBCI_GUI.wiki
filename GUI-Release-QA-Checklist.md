@@ -42,7 +42,7 @@ Available Data Modes:
 - Synthetic Mode
   - 4, 8, and 16 channel modes
 - BrainFlow Streaming Board
-  - This is an advanced feature. Example: You can connect to a Cyton using a Python script while specifying a streaming board over local IP and a port. Then, you can access the device data from Python as the primary thread, and also receive and visualize data in the GUI as a secondary thread. \
+  - This is an advanced feature. Example: You can connect to a Cyton using a Python script while specifying a streaming board over local IP and a port. Then, you can access the device data from Python as the primary thread, and also receive and visualize data in the GUI as a secondary thread.
 
 For each Data Source, there is also the option for a BrainFlow Streamer. This allows users to stream data to either a file or over the network, independently of the networking widget. The difference here is that it is formatted to work directly with BrainFlow. By default, we will save data in the same location as GUI CSV data but in the BrainFlow format. This means we are saving data in two formats at the same time.
 
