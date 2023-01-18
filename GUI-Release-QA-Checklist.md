@@ -46,6 +46,10 @@ Available Data Modes:
 
 For each Data Source, there is also the option for a BrainFlow Streamer. This allows users to stream data to either a file or over the network, independently of the networking widget. The difference here is that it is formatted to work directly with BrainFlow. By default, we will save data in the same location as GUI CSV data but in the BrainFlow format. This means we are saving data in two formats at the same time.
 
+![image3](https://user-images.githubusercontent.com/25914123/213272315-5080fadf-95cf-4a07-ac08-fb3b598f7d6c.png)
+![image2](https://user-images.githubusercontent.com/25914123/213272321-2d3dfd8b-d52d-42f2-8e80-4eea8b3721f6.png)
+
+
 ## GUI Widgets
 
 The GUI has a Widget framework which allows users to accomplish a variety and combination of tasks. Visit the [GUI Widget Guide](https://docs.openbci.com/Software/OpenBCISoftware/GUIWidgets/) for more information. Also, here is a full list of the Widgets in the GUI. Please note, some widgets can only be accessed depending on the data mode selected.
@@ -81,6 +85,9 @@ All GUI Widgets listed in the order of instantiation:
 ## GUI Console Log
 
 Please refer to the image below which highlights the GUI Console Log button.
+
+![image4](https://user-images.githubusercontent.com/25914123/213272356-68f0f970-b379-483e-98b8-3e4d53381e3f.png)
+
 
 ## Third Party Integrations via Networking
 
@@ -224,6 +231,9 @@ Finally, please make sure that you have a fully charged battery plugged into you
 17. You can also play with the filters to confirm that they effectively process the synthetic data on a given channel by looking at the FFT plot.
 
 Please refer to the screenshot below for a look at the Filter UI.
+
+![image1](https://user-images.githubusercontent.com/25914123/213272430-fe1c7c6f-73e3-4e9d-b983-faff0ad4aea4.png)
+
 
 ### Cyton Hardware Settings
 
